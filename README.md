@@ -4,14 +4,12 @@
 
 Зробила Віра Алфімова, група ЮРД-3М.
 
-## Технології
+Frontend: HTML (шаблони EJS), CSS (Bootstrap 5 + власні стилі), JavaScript
+Backend: Node.js, Express.js
+База даних: MongoDB (MongoDB Atlas) через Mongoose
+Архітектура: MVC (`models`, `views`, `controllers`) + окремі маршрути (`routes`)
 
-- **Frontend:** HTML (шаблони EJS), CSS (Bootstrap 5 + власні стилі), JavaScript
-- **Backend:** Node.js, Express.js
-- **База даних:** MongoDB (MongoDB Atlas) через Mongoose
-- **Архітектура:** MVC (`models`, `views`, `controllers`) + окремі маршрути (`routes`)
-
-## Структура 
+Структура 
 
 blog/
 ├── app.js                       головний файл, там налаштування і запуск сервера
