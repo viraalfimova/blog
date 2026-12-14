@@ -1,0 +1,19 @@
+<nav class="navbar navbar-expand bg-white border-bottom">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="/">PostBlog</a>
+    <ul class="navbar-nav">
+      <li class="nav-item">
+        <a class="nav-link <%= title === 'Головна' ? 'active' : '' %>" href="/">Головна</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link <%= title === 'Пости' ? 'active' : '' %>" href="/posts">Пости</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link <%= title === 'Додати пост' ? 'active' : '' %>" href="/add-post">
+          Додати пост
+        </a>
+      </li>
+    </ul>
+  </div>
+</nav>
+<main class="container page">

@@ -1,0 +1,32 @@
+<%- include('./partials/header.ejs') %> <%- include('./partials/nav.ejs') %>
+
+<div class="content-box">
+  <h1>Усі пости</h1>
+
+  <% if (posts.length === 0) { %>
+    <!-- якщо постів ще немає -->
+    <p class="text-muted">Поки що тут порожньо. Стань першим, хто напише пост!</p>
+    <a href="/add-post" class="btn btn-success">Написати пост</a>
+  <% } %>
+
+  <!-- проходимо по кожному посту зі списку і малюємо для нього картку -->
+  <% posts.forEach((post) => { %>
+    <article class="card post-card mb-3">
+      <div class="card-body">
+        <h2 class="h4 card-title"><%= post.title %></h2>
+        <p class="post-text"><%= post.description %></p>
+        <p class="text-muted small mb-3">
+          Автор: <b><%= post.author %></b>,
+          <%= post.createdAt.toLocaleDateString('uk-UA') %>
+        </p>
+        <a href="/edit/<%= post._id %>" class="btn btn-sm btn-outline-secondary">Редагувати</a>
+        <!-- data-id зберігає id поста, щоб JavaScript знав, що саме видаляти -->
+        <button class="btn btn-sm btn-outline-danger js-delete" data-id="<%= post._id %>">
+          Видалити
+        </button>
+      </div>
+    </article>
+  <% }) %>
+</div>
+
+<%- include('./partials/footer.ejs') %>

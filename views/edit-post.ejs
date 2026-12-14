@@ -1,0 +1,27 @@
+<%- include('./partials/header.ejs') %> <%- include('./partials/nav.ejs') %>
+
+<div class="content-box">
+  <h1>Редагувати пост</h1>
+
+  <!-- те саме що й для нового поста, але поля вже заповнені старими даними -->
+  <form method="POST" action="/edit/<%= post._id %>" class="js-post-form">
+    <div class="mb-3">
+      <label for="title" class="form-label">Назва</label>
+      <input type="text" id="title" name="title" class="form-control" maxlength="120"
+        value="<%= post.title %>" />
+    </div>
+    <div class="mb-3">
+      <label for="description" class="form-label">Текст поста</label>
+      <textarea id="description" name="description" class="form-control" rows="6"><%= post.description %></textarea>
+    </div>
+    <div class="mb-3">
+      <label for="author" class="form-label">Автор</label>
+      <input type="text" id="author" name="author" class="form-control" maxlength="60"
+        value="<%= post.author %>" />
+    </div>
+    <button type="submit" class="btn btn-success">Зберегти зміни</button>
+    <a href="/posts" class="btn btn-link">Скасувати</a>
+  </form>
+</div>
+
+<%- include('./partials/footer.ejs') %>

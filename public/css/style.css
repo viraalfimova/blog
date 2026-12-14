@@ -1,0 +1,37 @@
+/* Наші власні стилі поверх Bootstrap */
+
+body {
+  background: #f6f4ee;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.page {
+  flex: 1;
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.content-box {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.post-card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.post-text {
+  white-space: pre-line;
+}
+
+.footer {
+  background: #6f9a72;
+  color: #fff;
+  text-align: right;
+  padding: 16px 0;
+  font-size: 14px;
+}
